@@ -149,7 +149,7 @@ We focus on delivering timely, accurate, and insightful financial journalism tha
   Brussels is preparing an autumn proposal to soften bank capital requirements, following similar moves in Washington and London as European regulators ...
 
 
-*Last updated: December 24, 2026 at 13:13 UTC*
+*Last updated: December 25, 2026 at 13:02 UTC*
 
 <!-- FEED:END -->
 
